@@ -1,0 +1,5 @@
+{
+  "name": "MQTT WebSocket Client",
+  "description": "A modern, responsive MQTT client for testing public brokers over WebSockets. Features connection management, publish/subscribe capabilities, and real-time message logging.",
+  "requestFramePermissions": []
+}
